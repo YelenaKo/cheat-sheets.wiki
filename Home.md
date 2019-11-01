@@ -1,10 +1,10 @@
 # My cheat sheets
 ---
 
-* [Git & GitHub ↓](#git--github)
-* [Bash ↓](#bash)
-* [JavaScript ↓](#javascript)
-* [ReactJS ↓](#reactjs)
+* [Git & GitHub ↡](#git--github)
+* [Bash ↡](#bash)
+* [JavaScript ↡](#javascript)
+* [ReactJS ↡](#reactjs)
 
 ---
 ## [Git & GitHub](https://github.com/YelenaKo/ReactJs-TodoList/wiki/Work-with-Git-&-GitHub)
