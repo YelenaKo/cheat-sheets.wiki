@@ -1,15 +1,95 @@
 # Bash
-#### (THE BOURNE - AGAIN SHELL )
+_( *THE BOURNE - AGAIN SHELL* )_
+
 ---
 
-* [Bash script syntax](#bash-script-syntax)
+_[ # Set permissions in bash](#set-permissions-in-bash)_
 
+* _[Classes of users](#classes-of-users)_
+* _[Numerical permissions](#numerical-permissions)_
+* _[chmod](#chmod-change-mode)_
+
+_[ # Bash script syntax](#bash-script-syntax)_
+
+---
+## Set permissions in bash
+
+#### _Classes of users_
+
+Reference | Class | Description |
+----------|-------|-------------|
+u | user | file owner
+g | group | members of the file's group
+o | others | users who are neither the file's owner nor members of the file's group
+a | all | all three of the above ( or  _ugo_ )
+
+#### _Numerical permissions_
+
+Octal|  Binary | Symbols | Permissions |
+-----|---------|---------|-------------|
+0 | 000 | --- | none
+1 | 001 | --x | execute only
+2 | 010 | -w- | write only
+3 | 011 | -wx | write and execute
+4 | 100 | r-- | read only
+5 | 101 | r-x | read and execute
+6 | 110 | rw- | read and write
+7 | 111 | rwx | read, write and execute	
+
+```
+For example:  
+
+   0700 (-rwx------) =>  (rwx)+(---)+(---) 
+                         read, write, & execute only for owner
+   0770 (-rwxrwx---) =>  (rwx)+(rwx)+(---)
+                         read, write, & execute for owner and group
+   0777 (-rwxrwxrwx) =>  (rwx)+(rwx)+(rwx) read, write, & execute for owner, group and others
+                         read, write, & execute for owner, group and others
+
+   644  (-rw-r--r--) =>  (rw-)+(r--)+(r--) default setting for files -
+              read and write for user &  read only for group and others
+   755  (-rwxr-xr-x) =>  (rwx)+(r-x)+(r-x) default setting for directories - 
+              full permissions for user & read and execute permissions for group and others
+```
+#### chmod _(change mode)_
+```
+chmod [options] mode[,mode] file1 [file2 ...]
+
+chmod [references][operator][modes] file ...
+```
+```
+For example: 
+
+    chmod  ug=r file-name
+       (sets read permissions for user and group)
+
+    chmod  u+rw file-name
+       (adds read and write permissions for user)
+
+    chmod  g-w file-name
+       (removes write permissions for group)
+
+    chmod u+rw,g-w file-name 
+       (adds read and write permissions for user & removes write permissions for group)
+
+    chmod 755 file-name
+       (sets permissions for file)
+```
+[▲](#bash)
 
 ---
 ## Bash script syntax
+
+```
+# one-line comment
+
+: '
+multi-line
+comment
+'
+```
 ```
 #!/bin/bash
-# comment
 commands
    commands
    commands
