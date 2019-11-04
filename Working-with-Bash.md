@@ -39,6 +39,7 @@ Octal|  Binary | Symbols | Permissions |
 ```
 For example:  
 
+       user
       owner group others 
           ↓   ↓   ↓ 
    0700 (-rwx------) =>  (rwx)+(---)+(---) 
