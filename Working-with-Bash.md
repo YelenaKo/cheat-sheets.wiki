@@ -39,6 +39,8 @@ Octal|  Binary | Symbols | Permissions |
 ```
 For example:  
 
+      owner group others 
+          ↓   ↓   ↓ 
    0700 (-rwx------) =>  (rwx)+(---)+(---) 
                          read, write, & execute only for owner
    0770 (-rwxrwx---) =>  (rwx)+(rwx)+(---)
