@@ -1,3 +1,7 @@
+### [◁◁ Cheat Sheets Home page](https://github.com/YelenaKo/cheat-sheets) 
+
+---
+
 # Bash
 _( *THE BOURNE - AGAIN SHELL* )_
 
@@ -78,7 +82,7 @@ For example:
     chmod 755 file-name
        (sets permissions for file)
 ```
-[▲](#bash)
+[▲ Page Up](#bash)
 
 ---
 ## Bash script syntax
@@ -99,12 +103,16 @@ commands
    commands
 commands
 ```
-[▲](#bash)
+[▲ Page Up](#bash)
 
 ---
 
-Useful and interesting resources:
+### [◁◁ Cheat Sheets Home page](https://github.com/YelenaKo/cheat-sheets) 
 
-[The Bash Hackers Wiki](https://wiki.bash-hackers.org/)
+---
 
-[Bash scripting cheatsheet](https://devhints.io/bash)
+
+| :+1: Useful and interesting resources: |
+|---|
+| [The Bash Hackers Wiki](https://wiki.bash-hackers.org/) |
+| [Bash scripting cheatsheet](https://devhints.io/bash) |
