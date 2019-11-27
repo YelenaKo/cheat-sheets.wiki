@@ -13,6 +13,8 @@ _[ # Set permissions in bash](#set-permissions-in-bash)_
 * _[Numerical permissions](#numerical-permissions)_
 * _[chmod](#chmod-change-mode)_
 
+_[ # Redirection](#Redirection)_
+
 _[ # Bash script syntax](#bash-script-syntax)_
 
 ---
@@ -85,7 +87,28 @@ For example:
 [▲ Page Up](#bash)
 
 ---
+
+## Redirection
+
+Name| File Descriptors (n)| Description|
+---|---|---|
+stdin | 0 | standard input stream (e.g. keyboard) 
+stdout | 1 | standard output stream (e.g. monitor)
+stderr | 2 | standard error output stream (usually also on monitor)
+```
+command n> file
+```
+
+[▲ Page Up](#bash)
+
+---
+
 ## Bash script syntax
+
+Open nano editor:
+```
+ nano myfile.sh
+```
 
 ```
 # one-line comment
