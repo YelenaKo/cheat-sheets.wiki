@@ -129,6 +129,12 @@ commands
 [▲ Page Up](#bash)
 
 ---
+### `echo`
+``
+
+[▲ Page Up](#bash)
+
+---
 
 ### [◁◁ Cheat Sheets Home page](https://github.com/YelenaKo/cheat-sheets) 
 
@@ -139,3 +145,4 @@ commands
 |---|
 | [The Bash Hackers Wiki](https://wiki.bash-hackers.org/) |
 | [Bash scripting cheatsheet](https://devhints.io/bash) |
+| [All about redirections](https://catonmat.net/bash-one-liners-explained-part-three)|
