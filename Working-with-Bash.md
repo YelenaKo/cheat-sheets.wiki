@@ -108,6 +108,9 @@ command n> file
 Open nano editor:
 ```
  nano myfile.sh
+
+ ctrl+o - save the file
+ ctrl+x - exit
 ```
 
 ```
@@ -129,8 +132,58 @@ commands
 [▲ Page Up](#bash)
 
 ---
-### `echo`
-``
+### `variables` and `echo`
+```
+name="John"
+
+echo $name
+echo statement
+echo 'statement'
+echo "statement"
+```
+### Adding attributes to variables
+```
+declare -i a=123    //  declare a as integer
+declare -l a=Abc  // abc ->convert to to lower case
+declare -u a=Abc  // ABC ->convert to to upper case
+
+```
+### Arithmetic operations
+| Operators| Description| Example | Evaluates To |
+|---|---|---|---|
+| +, -, \*, \*\*, /	| addition, subtraction, multiply, exponentiation, divide | echo $(( 1 + 2 )) |  3 |
+| var++	 var-- | Increase / Decrease the variable var by 1 | echo $(( x++ )) | |
+| %	| Modulus | echo $(( 9 % 2 )) | 1 |
+| | | echo 1+2 | 12 (return string) |
+
+#### bc command
+
+Arithmetic Operators: 
+```
+Input :
+$ echo "1+2" | bc 
+
+Output : 3
+```
+```
+Input:
+$ a=`echo "1+2" | bc`
+$ echo $a
+
+Output : 3
+```
+
+### Comparison Operators
+
+ -lt (<), 
+ -gt (>), 
+ -le (<=), 
+ -ge (>=), 
+ -eq (==), 
+ -ne (!=)
+```
+[[ $a -lt $b ]]
+```
 
 [▲ Page Up](#bash)
 
