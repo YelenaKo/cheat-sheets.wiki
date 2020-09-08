@@ -1,4 +1,10 @@
+### [◁◁ Cheat Sheets Home page](https://github.com/YelenaKo/cheat-sheets) 
+
+---
+
 # CMD - Command Prompt - basic commands
+
+---
 
 ## Help
 
@@ -75,6 +81,15 @@
 `exit` - quits the cmd.exe program
 
 `.exit` - To exit from another program, press ^C  or type .exit
+
+
+[▲ Page Up](#bash)
+
+---
+
+### [◁◁ Cheat Sheets Home page](https://github.com/YelenaKo/cheat-sheets) 
+
+---
 
 
 
