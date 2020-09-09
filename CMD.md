@@ -76,6 +76,10 @@
 
 `C:\Windows\System32>program-file.exe`
 
+> `code .`
+
+> `C:\Users\app-folder>code .` launch **Visual Studio Code**
+
 ## Exit 
 
 `exit` - quits the cmd.exe program
