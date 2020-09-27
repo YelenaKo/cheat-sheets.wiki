@@ -87,7 +87,7 @@
 `.exit` - To exit from another program, press ^C  or type .exit
 
 
-[▲ Page Up](#bash)
+[▲ Page Up](#cmd---command-prompt---basic-commands)
 
 ---
 
