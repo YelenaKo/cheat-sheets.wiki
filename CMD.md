@@ -8,7 +8,7 @@
 
 ## Help
 
-`help` - a list with all commands
+`help` - a list of all commands
 
 `C:\WINDOWS\system32>help`
 
@@ -79,6 +79,10 @@
 > `code .`
 
 > `C:\Users\app-folder>code .` launch **Visual Studio Code**
+
+or
+
+> `start file-name`  Starts a separate window to run a specified program or command.
 
 ## Exit 
 
