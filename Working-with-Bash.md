@@ -7,6 +7,8 @@ _( *THE BOURNE - AGAIN SHELL* )_
 
 ---
 
+_[ # Basic commands](#basic-commands)_
+
 _[ # Set permissions in bash](#set-permissions-in-bash)_
 
 * _[Classes of users](#classes-of-users)_
@@ -18,6 +20,57 @@ _[ # Redirection](#Redirection)_
 _[ # Bash script syntax](#bash-script-syntax)_
 
 ---
+
+---
+
+## Basic commands
+<table> <tr> <td>
+
+`cd ~` change directory to ~ directory point
+
+`ls` List files in folder
+
+`cat [options] [file_names]`  Shows the file content in the terminal. 
+Used to read a file sequentially and print it to the standard output
+
+`vi [file-name]` create/open file in terminal
+> to exit from file(editor) esc - key button then ZZ 
+
+`clear` clean terminal window
+
+`rm [file-name]` remove file
+> `rm .[body-file-name].swp` delete swapped files  
+> `rm -r [folder-name]` delete folder and all its content
+
+`python [python-file-name]` runs python code
+
+`sh [shell-file-name]` runs shell code
+
+`gcc [c-file-name] -o [body-file-name]` compiles c files  
+then  
+`./[body-file-name]` run compiled c code
+
+`exit` log out
+
+`mv` moves files and folders, also can rename files
+
+`scp  [user@user:directory/file-name newUser@newUser:new-directory/new-file-name]` copies files from one computer or server to another  
+
+
+
+### launch an app
+
+`C:\Windows\System32>program-file.exe`
+
+> `code .`
+
+> `C:\Users\app-folder>code .` launch **Visual Studio Code**
+
+or
+
+> `start file-name`  Starts a separate window to run a specified program or command.
+</td> </tr> </table>
+
 ## Set permissions in bash
 
 #### _Classes of users_
