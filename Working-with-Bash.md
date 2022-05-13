@@ -211,7 +211,7 @@ declare -u a=Abc  // ABC ->convert to to upper case
 | %	| Modulus | echo $(( 9 % 2 )) | 1 |
 | | | echo 1+2 | 12 (return string) |
 
-#### bc command
+#### bc command (Bash/Basic Calculator)
 
 Arithmetic Operators: 
 ```
