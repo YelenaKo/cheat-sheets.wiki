@@ -28,9 +28,9 @@ _[ # Bash script syntax](#bash-script-syntax)_
 
 `cd ~` change directory to ~ directory point
 
-`ls` List files in folder
+`ls` list files in a folder
 
-`cat [options] [file_names]`  Shows the file content in the terminal. 
+`cat [options] [file_names]`  show the file content in the terminal. 
 Used to read a file sequentially and print it to the standard output
 
 `vi [file-name]` create/open file in terminal
@@ -41,22 +41,24 @@ Used to read a file sequentially and print it to the standard output
 `rm [file-name]` remove file
 > `rm .[body-file-name].swp` delete swapped files  
 > `rm -r [folder-name]` delete folder and all its content
+</td></tr><tr><td>
 
-`python [python-file-name]` runs python code
+`python [python-file-name]` run python code
 
-`sh [shell-file-name]` runs shell code
+`sh [shell-file-name]` run shell code
 
-`gcc [c-file-name] -o [body-file-name]` compiles c files  
+`gcc [c-file-name] -o [body-file-name]` compile c files  
 then  
 `./[body-file-name]` run compiled c code
+</td></tr><tr><td>
 
 `exit` log out
 
-`mv` moves files and folders, also can rename files
+`mv` move files and folders, also can rename files
 
-`scp  [user@user:directory/file-name newUser@newUser:new-directory/new-file-name]` copies files from one computer or server to another  
+`scp  [user@user:directory/file-name newUser@newUser:new-directory/new-file-name]` copy files from one computer or server to another  
 
-
+</td></tr><tr><td>
 
 ### launch an app
 
@@ -68,7 +70,7 @@ then
 
 or
 
-> `start file-name`  Starts a separate window to run a specified program or command.
+> `start file-name`  Start a separate window to run a specified program or command.
 </td> </tr> </table>
 
 ## Set permissions in bash
