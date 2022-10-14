@@ -25,7 +25,7 @@ or
 Then
 
    *  On the next window "Who's going to use this device?" enter your name and password
-   *  Finish the rest of installing process as normal
+   *  Finish the rest of installing process
 
 
 
