@@ -34,3 +34,35 @@ Then
 ## Administrator account
 
 How to enable the default Administrator account on Windows 11
+
+Launch CMD as administrator
+
+`net user` list all accounts of users
+
+`net user Administrator`  check the Administrator account "account active" status - (yes) or (no)
+
+`net user Administrator /active:yes`  enable the Administrator account
+
+`net user Administrator /active:no`  disable the account
+
+`net user administrator * `  set password. Password will not display.
+
+    * Hit Enter. 
+
+    * Type the password, hit Enter
+
+    * Repeat the password. Password will not display.
+
+```
+C:\WINDOWS\system32>net user
+
+C:\WINDOWS\system32>net user Administrator
+    ...
+    Account active               No
+    ...
+
+C:\WINDOWS\system32>net user Administrator /active:yes
+
+C:\WINDOWS\system32>net user administrator *
+
+```
