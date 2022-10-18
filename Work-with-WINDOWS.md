@@ -1,6 +1,6 @@
-* [](#link)
-* [](#) 
-* [](#)
+* [Microsoft training](#microsoft-training)
+* [Install & Setup](#install--setup) 
+* [How to enable Administrator account](#administrator-account)
 
 ---
 ## Microsoft training:
@@ -9,49 +9,41 @@ https://learn.microsoft.com/en-us/training/
 ---
 ## Install & Setup:
 
-* To install Windows 11 without a Microsoft Account and create a local account follow the usual instructions until you get to the login window.
+1. To install Windows 11 without a Microsoft Account and create a local account follow the usual instructions until you get to the login window.
 
- 
->  Open CMD using `Shift + F10` or `Shift + Fn + F10` 
+2. >  Open CMD using `Shift + F10` or `Shift + Fn + F10` 
 
->  Type `ipconfig /release` then hit "enter" to disable internet
+   >  Type `ipconfig /release` then hit Enter to disable Wi-Fi connection 
 
->  Click the back button on the screen
+   >  Click the back button on the screen
 
-or
+   or
 
->  Use "No Thank You" method, `no@thankyou.com` email and incorrect password used many times
+   >  Use "No Thank You" method, `no@thankyou.com` email and incorrect password used many times
 
-Then
-
-   *  On the next window "Who's going to use this device?" enter your name and password
-   *  Finish the rest of installing process
+3.  On the next window "Who's going to use this device?" enter your name and password
+4.  Finish the rest of installing process
 
 
 
 
 ---
-## Administrator account
+## Administrator account:
 
-How to enable the default Administrator account on Windows 11
+How to enable the default Administrator account on Windows 10, 11
 
-Launch CMD as administrator
+1. Launch CMD as administrator and use the following commands
 
-`net user` list all accounts of users
+2. `net user` list all accounts of users
 
-`net user Administrator`  check the Administrator account "account active" status - (yes) or (no)
+3. `net user Administrator`  check the Administrator account "account active" status - (yes) or (no)
 
-`net user Administrator /active:yes`  enable the Administrator account
+4. `net user Administrator /active:yes`  enable the Administrator account
 
-`net user Administrator /active:no`  disable the account
+   `net user Administrator /active:no`  disable the account
 
-`net user administrator * `  set password. Password will not display.
+5. `net user administrator *` set a password (optional). By default administrator account is not password protected
 
-    * Hit Enter. 
-
-    * Type the password, hit Enter
-
-    * Repeat the password. Password will not display.
 
 ```
 C:\WINDOWS\system32>net user
@@ -64,5 +56,9 @@ C:\WINDOWS\system32>net user Administrator
 C:\WINDOWS\system32>net user Administrator /active:yes
 
 C:\WINDOWS\system32>net user administrator *
+   * Hit Enter 
+   * Type the password (password will not display)
+   * Hit Enter
+   * Repeat the password
 
 ```
