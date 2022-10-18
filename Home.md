@@ -44,23 +44,23 @@ _[ # Work with WINDOWS](#Work-with-WINDOWS)_
 
 ```
 ╔  New in ES6
-╚╦═  let, const
- ╠═  Default parameter values
- ╠═  for...of / for...in
- ╠═  Arrow Functions
- ╠═  Classes
- ╠═  getPrototypeOf / setPrototypeOf
+  ╠═  let, const
+  ╠═  Default parameter values
+  ╠═  for...of / for...in
+  ╠═  Arrow Functions
+  ╠═  Classes
+  ╠═  getPrototypeOf / setPrototypeOf
 ╔  Closures and Execution Stack
 ╠  Arrays
 ╠  Objects
 ╠  Prototypes
-╚╦ Functions
- ╠═  IIFE
- ╠═  First-Class Functions
+╚  Functions
+  ╠═  IIFE
+  ╠═  First-Class Functions
 ╔ 
 ╠  
 ╠  
-╚  
+╚   
 ```
 [▲ Page Up](#my-cheat-sheets)
 
