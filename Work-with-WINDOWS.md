@@ -1,3 +1,6 @@
+### [◁◁ Cheat Sheets Home page](https://github.com/YelenaKo/cheat-sheets) 
+---
+
 * [Microsoft training](#microsoft-training)
 * [Install & Setup](#install--setup) 
 * [How to enable Administrator account](#administrator-account)
@@ -62,3 +65,5 @@ C:\WINDOWS\system32>net user administrator *
    * Repeat the password
 
 ```
+
+### [◁◁ Cheat Sheets Home page](https://github.com/YelenaKo/cheat-sheets) 
