@@ -44,9 +44,19 @@ _[ # Work with WINDOWS](#Work-with-WINDOWS)_
 
 ```
 ╔  ES6
-╠  Closures and Execution Stack
-╠  IIFE
-╠  First-Class Functions
+╚╦═  let, const
+ ╠═  Default parameter values
+ ╠═  for...of / for...in
+ ╠═  Arrow Functions
+ ╠═  Classes
+ ╠═  getPrototypeOf / setPrototypeOf
+╔ Closures and Execution Stack
+╠  Arrays
+╠  Objects
+╠  Prototypes
+╚╦ Functions
+ ╠═ IIFE
+╔ First-Class Functions
 ╠  
 ╠  
 ╚  
