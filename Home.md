@@ -43,7 +43,7 @@ _[ # Work with WINDOWS](#Work-with-WINDOWS)_
 ## [JavaScript](https://github.com/YelenaKo/JS-and-DOM-manipulations-Project-0-TODO-App/wiki/Home)
 
 ```
-╔  ES6
+╔  New in ES6
 ╚╦═  let, const
  ╠═  Default parameter values
  ╠═  for...of / for...in
