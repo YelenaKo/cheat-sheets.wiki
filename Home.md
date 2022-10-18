@@ -50,13 +50,14 @@ _[ # Work with WINDOWS](#Work-with-WINDOWS)_
  ╠═  Arrow Functions
  ╠═  Classes
  ╠═  getPrototypeOf / setPrototypeOf
-╔ Closures and Execution Stack
+╔  Closures and Execution Stack
 ╠  Arrays
 ╠  Objects
 ╠  Prototypes
 ╚╦ Functions
- ╠═ IIFE
-╔ First-Class Functions
+ ╠═  IIFE
+ ╠═  First-Class Functions
+╔ 
 ╠  
 ╠  
 ╚  
