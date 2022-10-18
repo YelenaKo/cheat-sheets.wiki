@@ -35,7 +35,7 @@ https://learn.microsoft.com/en-us/training/
 
 How to enable the default Administrator account on Windows 10, 11
 
-1. Launch CMD as administrator and use the following commands
+1. Launch CMD as **administrator** and use the following commands
 
 2. `net user` list all accounts of users
 
